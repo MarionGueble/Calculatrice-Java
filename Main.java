@@ -14,7 +14,28 @@ public class Main {
         System.out.print("Choisissez une option : ");
         int choix = scanner.nextInt();
 
-        System.out.println("Vous avez choisi l'option : " + choix);
+        System.out.print("Entrez le premier nombre : ");
+        double nombre1 = scanner.nextDouble();
+
+        System.out.print("Entrez le deuxième nombre : ");
+        double nombre2 = scanner.nextDouble();
+
+        switch (choix) {
+            case 1:
+                System.out.println("Résultat : " + (nombre1 + nombre2));
+                break;
+            case 2:
+                System.out.println("Résultat : " + (nombre1 - nombre2));
+                break;
+            case 3:
+                System.out.println("Résultat : " + (nombre1 * nombre2));
+                break;
+            case 4:
+                System.out.println("Résultat : " + (nombre1 / nombre2));
+                break;
+            default:
+                System.out.println("Option invalide.");
+        }
 
         scanner.close();
     }
